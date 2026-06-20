@@ -1,0 +1,14 @@
+langgraph
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+langchain-openai
+langchain-anthropic
+langchain-google-genai
+faiss-cpu
+sentence-transformers
+python-dotenv
+gradio
+streamlit
